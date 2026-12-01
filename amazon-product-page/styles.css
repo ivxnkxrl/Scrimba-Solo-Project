@@ -11,12 +11,11 @@ body {
 .breadcrumb {
   color: #565959;
   margin-bottom: 8px;
-  font-size: 12px;
 }
 
 .main-img {
   box-shadow: 0 2px 5px lightgray;
-  max-width: 300px;
+  max-width: 400px;
 }
 
 .main-wrapper {
@@ -29,8 +28,9 @@ body {
 
 .title {
   font-weight: lighter;
-  max-width: 540px;
-  margin-bottom: 12px;
+  font-size: 45px;
+  max-width: 700px;
+  margin-bottom: 16px;
 }
 
 a {
@@ -38,16 +38,18 @@ a {
 }
 
 .rating-img {
-  width: 120px;
+  width: 150px;
 }
 
 .sub-head {
   font-weight: bold;
+  font-size: 22px;
 }
 
 p {
-  max-width: 540px;
-  margin: 12px 0;
+  font-size: 20px;
+  max-width: 670px;
+  margin: 14px 0;
 }
 
 
