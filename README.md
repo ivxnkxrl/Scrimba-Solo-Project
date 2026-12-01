@@ -17,7 +17,7 @@ and showcases my practical development skills.
 | --- | --- | --- | --- | --- |
 | 01 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css-c0p) | [The Daily Dribble Newsletter](./daily-dribble-newsletter/) | Completed | 12-01-26 |
 | 02 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css-c0p) | [Amazon Product Page](./amazon-product-page/) | Completed | 12-01-26 |
-| 03 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css-c0p) | [Web Agency Hero]() | Not Started | — |
+| 03 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css-c0p) | [Web Agency Hero](./web-agency-hero/) | Completed | 12-01-26 |
 | 04 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css-c0p) | [Hometown homepage]() | Not Started | — |
 
 
