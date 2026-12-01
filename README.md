@@ -15,10 +15,10 @@ and showcases my practical development skills.
 
 | No. | Course | Project | Status | Date Completed |
 | --- | --- | --- | --- | --- |
-| 01 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css-c0p) | [The Daily Dribble Newsletter](./daily-dribble-newsletter/Daily-Dribble-Newsletter.png) | Completed | 12-01-26 |
-| 02 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css-c0p) | [Amazon Product Page](./amazon-product-page/Amazon-Product-Page.png) | Completed | 12-01-26 |
-| 03 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css-c0p) | [Web Agency Hero](./web-agency-hero/Web%20Agency%20Hero.png) | Completed | 12-01-26 |
-| 04 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css-c0p) | [Hometown homepage]() | Not Started | — |
+| 01 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css-c0p) | [The Daily Dribble Newsletter](./daily-dribble-newsletter/) | Completed | 12-01-26 |
+| 02 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css-c0p) | [Amazon Product Page](./amazon-product-page/) | Completed | 12-01-26 |
+| 03 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css-c0p) | [Web Agency Hero](./web-agency-hero/) | Completed | 12-01-26 |
+| 04 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css-c0p) | [Hometown homepage](./hometown-homepage/) | Completed | 12-01-26 |
 
 
 ### Status Legend
