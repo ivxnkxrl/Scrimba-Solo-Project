@@ -15,7 +15,7 @@ and showcases my practical development skills.
 
 | No. | Course | Project | Status | Date Completed |
 | --- | --- | --- | --- | --- |
-| 01 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css-c0p) | [The Daily Dribble Newsletter]() | In Progress | — |
+| 01 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css-c0p) | [The Daily Dribble Newsletter](./daily-dribble-newsletter/) | Completed | 12-01-26 |
 | 02 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css-c0p) | [Amazon Product Page]() | Not Started | — |
 | 03 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css-c0p) | [Web Agency Hero]() | Not Started | — |
 | 04 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css-c0p) | [Hometown homepage]() | Not Started | — |
