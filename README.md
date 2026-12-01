@@ -28,8 +28,8 @@ and showcases my practical development skills.
 
 ## Current Technologies
 
-- HTML
-- CSS
+- HTML5
+- CSS3
 
 Additional technologies will be added as I progress through the courses.
 
