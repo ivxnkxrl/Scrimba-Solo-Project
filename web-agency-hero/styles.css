@@ -10,33 +10,33 @@ body {
 }
 
 div {
-  margin: 70px 50px;
+  margin: 150px 100px;
 }
 
 h1 {
-  font-size: 50px;
+  font-size: 100px;
   font-weight: 900;
-  max-width: 350px;
-  line-height: 55px;
+  max-width: 700px;
+  line-height: 100px;
   margin-bottom: 24px;
 }
 
 p {
-  font-size: 24px;
-  line-height: 24px;
-  max-width: 350px;
-  margin-bottom: 30px;
+  font-size: 50px;
+  line-height: 60px;
+  max-width: 700px;
+  margin-bottom: 50px;
 }
 
 span {
-  border-bottom: 4px solid #0ea5e9;
+  border-bottom: 8px solid #0ea5e9;
 }
 
 button {
   color: white;
   background-color: #0ea5e9;
   font-weight: bold;
-  font-size: 22px;
-  padding: 14px 28px;
+  font-size: 46px;
+  padding: 24px 58px;
   border: none;
 }
